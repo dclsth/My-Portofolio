@@ -1,0 +1,532 @@
+ body {
+            margin: 0;
+            padding: 0;  
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #ffffff6c;
+        }
+        header{
+            background-color: #1A2C5B;  
+            position: sticky;
+            z-index: 1000;
+            top: 0;
+            box-shadow: 0px 2px 3px rgb(0, 0, 0);
+        }   
+
+        nav{
+            display: flex;
+            justify-content: space-between; 
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 10px 0px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 0;
+        }
+
+        .nav ul li{
+            margin-left: 50px;
+            padding: 10px;
+            border-radius: 10px;
+            
+        }
+
+        .nav ul li:hover{
+            background-color: #E91E63;
+            cursor: pointer;
+
+        }
+
+        .nav ul li a {
+            color: white;
+            text-decoration: none;
+
+        }
+
+        #home {
+            background:linear-gradient(150deg,grey ,#f0f0f0 50%, grey);
+            min-height: 90vh; /* Tinggi minimal 1 layar penuh */
+            width: 98.825vw;
+            margin-top: -20px;;
+            padding-top:10px;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            scroll-margin-top: 70px;
+        }
+
+        #home h1{
+            text-align: center;
+            font-size: 3.5em;
+            font-family:Georgia, 'Times New Roman', Times, serif;
+        }
+
+        #dara h1 {
+            color: #E91E63;
+            margin-bottom: -25px;
+        }
+
+        #porto h1 {
+            color: #1A2C5B;
+        }
+
+        #home a {
+            padding: 10px 20px;
+            font-size: 1.25em;
+            border-radius: 15px;
+            background-color: #E91E63;
+            text-decoration: none;
+            color: white;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        #home a:hover {
+            background-color: #e25987e0;
+        }
+
+        #about{
+            scroll-margin-top: 40px;
+        }
+
+        #aboutme {
+            min-height: 100vh; 
+            width: 98.825vw;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: justify;
+            background-color:#1a2c5b;
+        }
+
+        #deskripsi {
+            width: 300px;
+            margin-right: 100px;
+            box-shadow: 3px 5px 3px rgb(0, 0, 0);
+        }
+
+        .aboutmi {
+            padding: 20px;
+            color: white;
+            border-radius: 20px;
+            background-color:#1a2c5b;
+        }
+
+        #aboutmecont {
+            width: 1000px;
+            height: 450px;
+            background-color: #cdcdcd44;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 15px;
+            box-shadow: 5px 5px 3px rgb(0, 0, 0);
+        }
+
+        #youtube {
+            min-height: 90vh; 
+            width: 98.825vw;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        #youtube h2{
+            margin-right: 200px;
+            margin-left: -100px;
+            width: 150px;
+        }
+
+        iframe {
+            margin-right: -100px;
+        }
+
+        #skills {
+            min-height: 90vh; 
+            width: 98.825vw; 
+            margin-bottom: 0;
+            scroll-margin-top: 120px;
+
+        }
+
+        #skills h2 {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            background-color: #1A2C5B;
+            width: 200px;
+            margin: 0 auto;
+            padding:10px;
+            border-radius: 25px;
+            margin-top: 50px;;
+        }
+
+        .skills {
+            background-color: #9797976e;
+            border-radius: 8px;
+            padding: 20px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            transition: transform 0.2s ease-in-out;
+            box-shadow: 5px 5px 5px rgba(67, 67, 67, 0.429);
+        }
+
+        .skillsbox {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 50px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .skills:hover{
+            transform: translateY(-5px);
+            box-shadow: 5px 8px 5px rgba(67, 67, 67, 0.429);
+        }
+
+        .skillscontainer {
+        flex: 3;
+        background-color: rgb(198, 198, 198);
+        border-radius: 5px;
+        height: 12px;
+        overflow: hidden;
+        }
+
+        .progress-bar {
+        background-color: #E91E63;
+        height: 100%;
+        border-radius: 5px;
+        transition: width 0.8s ease-in-out;
+        }
+
+        .projects {
+            min-height: 90vh; 
+            width: 98.825vw; 
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #1A2C5B;
+        }
+
+        .projectcontainer {
+            width: 350px;
+            height: 300px;
+            text-align: center;
+            background-color: #ffffffc0;
+            margin: 0px 30px 0px 30px;
+            padding: 25px;
+            border-radius: 30px;
+            transition: transform 0.2s ease-in-out;
+            box-shadow: 5px 5px 5px rgba(0, 0, 0, 0.429);
+            padding-top: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            position: relative;
+            font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif
+        }
+
+        .projectcontainer h3 {
+            margin-bottom: -5px;
+        }
+
+        .projectcontainer:hover{
+            transform: translateY(-5px);
+            box-shadow: 5px 8px 5px rgba(0, 0, 0, 0.429);
+        }
+
+        #projects h2{
+            background-color: #1A2C5B;
+            color: white;
+            margin-bottom: -30px;
+            margin-top: 30px;;
+            padding-top: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2em;
+            font-family:Georgia, 'Times New Roman', Times, serif; 
+        }
+
+        #projects {
+            scroll-margin-top: 70px;
+
+        }
+
+        .foto img {
+            border-radius: 10px;
+            box-shadow: 5px 5px 5px rgba(67, 67, 67, 0.429);
+        }
+
+        .button button{
+            border: none;
+            width: 300px;
+            background-color: black ;
+            color: white;
+            padding: 10px;
+            cursor: pointer;
+            border-radius: 7px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: Arial, Helvetica, sans-serif;
+        
+        }
+
+        .button a{
+            text-decoration: none;
+        }
+
+        .projects button:hover{
+            background-color: rgb(88, 88, 88);
+        }
+
+        .button {
+        display: flex;
+        gap: 10px;
+        margin-top: auto; 
+        width: 100%;
+        justify-content: center; 
+    }
+
+    .cv {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 50px;;
+    }
+
+    .cv h2{
+        margin: 50px auto 30px auto;
+        background-color: #1A2C5B;
+        color: white;
+        padding: 15px;
+        border-radius: 20px;
+    }
+
+    #CV {
+        scroll-margin-top: 70px;
+    }
+
+    .cv embed{
+        width: 500px;
+        height: 750px;
+    }
+
+    #data ul {
+        list-style: none;
+        display: flex;
+        flex-direction: row;
+        gap: 30px;
+        vertical-align: center;
+    }
+
+    #data ul li {
+        vertical-align: center;
+        margin-top: 10px;;
+    }
+
+    #data img:hover {
+        filter: invert(30%);
+
+     }
+
+    #data {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        vertical-align: center;
+    }
+
+    footer {
+        background-color: rgb(36, 36, 36);
+        color: white;
+        height: 100px;
+    }
+    @media screen and (max-width: 1300px){
+        body {
+            overflow-x: hidden;
+        }
+
+    }
+
+    @media screen and (max-width: 1200px){
+
+        body {
+            overflow-x: hidden;
+
+        }
+        .projects {
+            display: flex;
+            flex-wrap: wrap;
+            background-color: #1A2C5B;
+            padding-bottom: 50px;
+        }
+
+        #projects h2{
+            padding-bottom: 30px;;
+        } 
+
+        .projectcontainer{
+            margin-top: 30px;
+        }
+
+
+    }
+    
+    @media screen and (max-width: 900px){
+        #skills {
+            padding-bottom: 50px;
+            height: auto;
+            min-height: auto;
+        }
+        .skillsbox {
+            grid-template-columns: 1fr;
+            max-width: 85%; /* Mengurangi lebar container skill */
+            gap: 20px;
+        }
+
+        #CV embed {
+            width: 400px; /* Mengurangi lebar PDF viewer */
+            height: 600px;
+            overflow-x: hidden;
+        }
+
+        #youtube h2{
+            margin-right: 20px;
+        }
+
+    }
+
+    @media screen and (max-width: 768px) {
+
+        body {
+            overflow-x: hidden;
+
+        }
+
+        /* --- Menyesuaikan lebar section utama --- */
+        #home, #aboutvideo, #aboutme, #youtube, #skills, .projects, #CV {
+            width: 100vw; 
+        }
+
+        /* --- Navigasi --- */
+        nav ul li {
+            visibility:hidden;
+        };
+
+        nav img {
+            display: block;
+            margin: 0 auto;
+        }
+
+        /* --- Home Section --- */
+        #home h1 {
+            font-size: 2.5em;
+        }
+        
+        /* --- About Me Section --- */
+        #aboutmecont {
+            flex-direction: column;
+            height: auto;
+            padding: 10px;
+            width: 100%;
+            margin: 0px 30px 0px 10px;
+        }
+
+        #aboutme {
+            padding: 20px 0px;
+        }
+        #deskripsi {
+            width: 90%;
+            margin-right: 0;
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        #foto img {
+            width: 250px;
+        }
+
+        /* --- Video and YouTube --- */
+        #about video {
+            width: 400px;
+            height: 250px;
+        }
+        #youtube {
+            flex-direction: column;
+            text-align: center;
+            padding: 20px 0;
+        }
+        #youtube h2 {
+            margin: 0 0 20px 0;
+            width: 90%;
+        }
+        #youtube iframe {
+            width: 90vw;
+            height: 50.625vw; /* Menjaga rasio 16:9 */
+            margin-right: 0;
+        }
+
+        /* --- Skills Section --- */
+        #skills {
+            padding-bottom: 50px;
+            height: auto;
+            min-height: auto;
+        }
+        .skillsbox {
+            grid-template-columns: 1fr;
+            max-width: 85%; /* Mengurangi lebar container skill */
+            gap: 20px;
+        }
+
+        /* --- Projects Section --- */
+        #projects h2 {
+           margin-bottom: 0px;
+           margin-top: 80px;
+           padding-top: 30px;
+        }
+
+        .projects {
+            flex-direction: column; /* Membuat project menurun ke bawah */
+            align-items: center;
+            gap: 40px; /* Jarak antar project */
+            height: auto; /* Memanjangkan background biru sesuai konten */
+            min-height: auto; /* Mengganti min-height sebelumnya */
+            padding: 50px 0; /* Memberi ruang di atas dan bawah */
+        }
+        .projectcontainer {
+            margin: 0;
+            width: 80%; /* Menyesuaikan lebar project card */
+            height: auto; /* Tinggi card otomatis */
+            padding-bottom: 25px;
+        }
+        .projectcontainer img {
+            width: 100%; /* Gambar mengisi lebar card */
+            height: auto;
+        }
+
+
+        /* --- CV Section --- */
+        #CV embed {
+            width: 400px; /* Mengurangi lebar PDF viewer */
+            height: 600px;
+            overflow-x: hidden;
+        }
+
+        .button button {
+            width: 500px;
+            height: 50px;   
+        }
+        .button img {
+            width: 30px;
+        }
+
+    }
